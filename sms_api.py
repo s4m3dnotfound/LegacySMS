@@ -2,7 +2,7 @@ import requests
 from random import choice, randint
 from string import ascii_lowercase
 from colorama import Fore, Style
- s
+
 #Bu Tool "https://github.com/s4m3dnotfound/LegacySMS" adresine aittir.
 class SendSms():
     adet = 0
