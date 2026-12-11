@@ -4,16 +4,16 @@
 
 [![Ziyaret Sayısı](https://hits.sh/github.com/s4m3dnotfound/LegacySMS.svg?style=flat-square&label=görüntülenme&color=4caf50)](https://hits.sh/github.com/s4m3dnotfound/LegacySMS/)
 
-# ℹ️2026 GÜNCELLEMESİ
--Çalışmayan ve Gereksiz SMS'ler silindi.
+# ℹ️LegacySMS-V3 GÜNCELLEMESİ
+- API Optimizasyonu ve Hız: Çalışmayan servis/API'ler kaldırıldı; yerlerine daha iyi çalışan API'ler eklenerek SMS'lerin gönderim hızı ve akış performansı artırıldı.
 
--Bilgisayar kullanıcıları artık pyton indirmeden anında kullanabilecek.
+- Yasal Bilgilendirme Ekranı: Ana menüye ''Yasal Bilgilendirme'' seçeneği eklendi.
 
--Arayüz ve Bilgilendirme eklendi.
+- Doğrudan Kullanım Akışı: Yasal bilgilendirme ekranındaki 1- Kullanmaya başla seçeneği, ana ekrana dönmeden doğrudan SMS gönderim akışına (sms_gonder_akisi()) bağlandı.
 
--Tema değişti.
+- Gönderim Sonu Bilgilendirmesi: SMS gönderimi bittiğinde ana ekrana dönüş satırının hemen üzerine (SMS'ler bazen eksik gönderilebilir.) notu eklendi. SMS'lerin anlık yoğunluğu, hız sınırları veya zaman aşımı gibi nedenlerle bazı SMS'lerin iletilmemesini "program dondu ya da hata verdi" sanıp kullanıcıların boşuna tekrar denemesini önlemek amacıyla eklendi.
 
--Hatalar giderildi.
+- Görünüm ve Sürüm Güncellemeleri: Başlangıç ekranı ve alt bilgi satırı LegacySMS-V3 (2026/2027) sürüm bilgisine göre güncellendi.
 
 # 👨🏻‍💻TERMUX KURULUMU
 𝟭-) pkg install git
