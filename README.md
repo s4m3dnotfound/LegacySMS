@@ -9,8 +9,6 @@
 
 - Yasal Bilgilendirme Ekranı: Ana menüye ''Yasal Bilgilendirme'' seçeneği eklendi.
 
-- Doğrudan Kullanım Akışı: Yasal bilgilendirme ekranındaki 1- Kullanmaya başla seçeneği, ana ekrana dönmeden doğrudan SMS gönderim akışına (sms_gonder_akisi()) bağlandı.
-
 - Gönderim Sonu Bilgilendirmesi: SMS gönderimi bittiğinde ana ekrana dönüş satırının hemen üzerine (SMS'ler bazen eksik gönderilebilir.) notu eklendi. SMS'lerin anlık yoğunluğu, hız sınırları veya zaman aşımı gibi nedenlerle bazı SMS'lerin iletilmemesini "program dondu ya da hata verdi" sanıp kullanıcıların boşuna tekrar denemesini önlemek amacıyla eklendi.
 
 - Görünüm ve Sürüm Güncellemeleri: Başlangıç ekranı ve alt bilgi satırı LegacySMS-V3 (2026/2027) sürüm bilgisine göre güncellendi.
