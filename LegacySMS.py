@@ -2,7 +2,7 @@ from colorama import Fore, Style
 from time import sleep
 from os import system
 from sms_api import SendSms
-import threadin
+import threading
 
 # --- Başlangıç Bilgilendirme Ekranı ---
 system("cls||clear")
